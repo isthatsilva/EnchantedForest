@@ -2,6 +2,18 @@
 
 A 2D platformer built with MonoGame. You play as **Lyra**, a forest guardian, racing to collect every crystal in each level while being hunted by a wolf — with your fairy companion **Lumi** at your side to warn you of danger.
 
+## Screenshots
+
+![Level 1: Lyra and Lumi at the start, with the wolf patrolling ahead](docs/screenshots/level-1.png)
+
+| Main menu | Level 3 |
+|---|---|
+| ![Main menu with controls](docs/screenshots/main-menu.png) | ![Level 3 with more crystals and flower monsters](docs/screenshots/level-3.png) |
+
+| Paused |
+|---|
+| ![Pause overlay on Level 2](docs/screenshots/paused.png) |
+
 ## Story
 
 The forest's crystals have been scattered, and a wolf prowls the woods looking for you. Guide Lyra through three levels, grab every crystal, dodge (or outrun) the wolf, and stay away from the flower monsters rooted along the path. Collect all the crystals in the final level and the Forest Heart is restored.
