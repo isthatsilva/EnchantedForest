@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# MonoGame content pipeline output
+Content/bin/
+Content/obj/
+
+# IDE / editor
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.swp
+
+# macOS
+.DS_Store
+
+# Misc
+*.log
